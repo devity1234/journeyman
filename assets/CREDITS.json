@@ -1,0 +1,614 @@
+{
+ "texture:asphalt_02": {
+  "source": "https://polyhaven.com/a/asphalt_02",
+  "licence": "CC0"
+ },
+ "texture:bark_brown_02": {
+  "source": "https://polyhaven.com/a/bark_brown_02",
+  "licence": "CC0"
+ },
+ "texture:beige_wall_001": {
+  "source": "https://polyhaven.com/a/beige_wall_001",
+  "licence": "CC0"
+ },
+ "texture:box_profile_metal_sheet": {
+  "source": "https://polyhaven.com/a/box_profile_metal_sheet",
+  "licence": "CC0"
+ },
+ "texture:brick_wall_10": {
+  "source": "https://polyhaven.com/a/brick_wall_10",
+  "licence": "CC0"
+ },
+ "texture:brown_mud_dry": {
+  "source": "https://polyhaven.com/a/brown_mud_dry",
+  "licence": "CC0"
+ },
+ "texture:brushed_concrete_03": {
+  "source": "https://polyhaven.com/a/brushed_concrete_03",
+  "licence": "CC0"
+ },
+ "texture:concrete_block_wall": {
+  "source": "https://polyhaven.com/a/concrete_block_wall",
+  "licence": "CC0"
+ },
+ "texture:concrete_block_wall_02": {
+  "source": "https://polyhaven.com/a/concrete_block_wall_02",
+  "licence": "CC0"
+ },
+ "texture:concrete_block_wall_03": {
+  "source": "https://polyhaven.com/a/concrete_block_wall_03",
+  "licence": "CC0"
+ },
+ "texture:concrete_floor_painted": {
+  "source": "https://polyhaven.com/a/concrete_floor_painted",
+  "licence": "CC0"
+ },
+ "texture:concrete_floor_worn_001": {
+  "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+  "licence": "CC0"
+ },
+ "texture:concrete_pavement": {
+  "source": "https://polyhaven.com/a/concrete_pavement",
+  "licence": "CC0"
+ },
+ "texture:corrugated_iron_02": {
+  "source": "https://polyhaven.com/a/corrugated_iron_02",
+  "licence": "CC0"
+ },
+ "texture:dirty_carpet": {
+  "source": "https://polyhaven.com/a/dirty_carpet",
+  "licence": "CC0"
+ },
+ "texture:floor_tiles_06": {
+  "source": "https://polyhaven.com/a/floor_tiles_06",
+  "licence": "CC0"
+ },
+ "texture:grass_ground": {
+  "source": "https://polyhaven.com/a/grass_ground",
+  "licence": "CC0"
+ },
+ "texture:gravel_floor_02": {
+  "source": "https://polyhaven.com/a/gravel_floor_02",
+  "licence": "CC0"
+ },
+ "texture:grey_roof_01": {
+  "source": "https://polyhaven.com/a/grey_roof_01",
+  "licence": "CC0"
+ },
+ "texture:interior_tiles": {
+  "source": "https://polyhaven.com/a/interior_tiles",
+  "licence": "CC0"
+ },
+ "texture:laminate_floor_02": {
+  "source": "https://polyhaven.com/a/laminate_floor_02",
+  "licence": "CC0"
+ },
+ "texture:laminate_floor_03": {
+  "source": "https://polyhaven.com/a/laminate_floor_03",
+  "licence": "CC0"
+ },
+ "texture:leafy_grass": {
+  "source": "https://polyhaven.com/a/leafy_grass",
+  "licence": "CC0"
+ },
+ "texture:medieval_blocks_03": {
+  "source": "https://polyhaven.com/a/medieval_blocks_03",
+  "licence": "CC0"
+ },
+ "texture:metal_plate": {
+  "source": "https://polyhaven.com/a/metal_plate",
+  "licence": "CC0"
+ },
+ "texture:oak_wood_planks": {
+  "source": "https://polyhaven.com/a/oak_wood_planks",
+  "licence": "CC0"
+ },
+ "texture:old_linoleum_flooring_01": {
+  "source": "https://polyhaven.com/a/old_linoleum_flooring_01",
+  "licence": "CC0"
+ },
+ "texture:oriented_strand_board": {
+  "source": "https://polyhaven.com/a/oriented_strand_board",
+  "licence": "CC0"
+ },
+ "texture:plywood": {
+  "source": "https://polyhaven.com/a/plywood",
+  "licence": "CC0"
+ },
+ "texture:reed_roof_03": {
+  "source": "https://polyhaven.com/a/reed_roof_03",
+  "licence": "CC0"
+ },
+ "texture:rough_linen": {
+  "source": "https://polyhaven.com/a/rough_linen",
+  "licence": "CC0"
+ },
+ "texture:rough_wood": {
+  "source": "https://polyhaven.com/a/rough_wood",
+  "licence": "CC0"
+ },
+ "texture:rusty_metal_02": {
+  "source": "https://polyhaven.com/a/rusty_metal_02",
+  "licence": "CC0"
+ },
+ "texture:terrazzo_tiles": {
+  "source": "https://polyhaven.com/a/terrazzo_tiles",
+  "licence": "CC0"
+ },
+ "texture:weathered_planks": {
+  "source": "https://polyhaven.com/a/weathered_planks",
+  "licence": "CC0"
+ },
+ "texture:wood_floor_worn": {
+  "source": "https://polyhaven.com/a/wood_floor_worn",
+  "licence": "CC0"
+ },
+ "texture:wood_table_001": {
+  "source": "https://polyhaven.com/a/wood_table_001",
+  "licence": "CC0"
+ },
+ "model:ArmChair_01": {
+  "source": "https://polyhaven.com/a/ArmChair_01",
+  "licence": "CC0"
+ },
+ "model:Chandelier_01": {
+  "source": "https://polyhaven.com/a/Chandelier_01",
+  "licence": "CC0"
+ },
+ "model:Lantern_01": {
+  "source": "https://polyhaven.com/a/Lantern_01",
+  "licence": "CC0"
+ },
+ "model:Rockingchair_01": {
+  "source": "https://polyhaven.com/a/Rockingchair_01",
+  "licence": "CC0"
+ },
+ "model:WetFloorSign_01": {
+  "source": "https://polyhaven.com/a/WetFloorSign_01",
+  "licence": "CC0"
+ },
+ "model:barrel_03": {
+  "source": "https://polyhaven.com/a/barrel_03",
+  "licence": "CC0"
+ },
+ "model:bench_vice_01": {
+  "source": "https://polyhaven.com/a/bench_vice_01",
+  "licence": "CC0"
+ },
+ "model:boombox": {
+  "source": "https://polyhaven.com/a/boombox",
+  "licence": "CC0"
+ },
+ "model:brass_candleholders": {
+  "source": "https://polyhaven.com/a/brass_candleholders",
+  "licence": "CC0"
+ },
+ "model:brass_pan_01": {
+  "source": "https://polyhaven.com/a/brass_pan_01",
+  "licence": "CC0"
+ },
+ "model:brass_pot_01": {
+  "source": "https://polyhaven.com/a/brass_pot_01",
+  "licence": "CC0"
+ },
+ "model:caged_hanging_light": {
+  "source": "https://polyhaven.com/a/caged_hanging_light",
+  "licence": "CC0"
+ },
+ "model:cardboard_box_01": {
+  "source": "https://polyhaven.com/a/cardboard_box_01",
+  "licence": "CC0"
+ },
+ "model:ceiling_fan": {
+  "source": "https://polyhaven.com/a/ceiling_fan",
+  "licence": "CC0"
+ },
+ "model:cement_bag": {
+  "source": "https://polyhaven.com/a/cement_bag",
+  "licence": "CC0"
+ },
+ "model:ceramic_vase_01": {
+  "source": "https://polyhaven.com/a/ceramic_vase_01",
+  "licence": "CC0"
+ },
+ "model:clipboard": {
+  "source": "https://polyhaven.com/a/clipboard",
+  "licence": "CC0"
+ },
+ "model:compost_bag_02": {
+  "source": "https://polyhaven.com/a/compost_bag_02",
+  "licence": "CC0"
+ },
+ "model:covered_car": {
+  "source": "https://polyhaven.com/a/covered_car",
+  "licence": "CC0"
+ },
+ "model:dining_chair_02": {
+  "source": "https://polyhaven.com/a/dining_chair_02",
+  "licence": "CC0"
+ },
+ "model:dustpan": {
+  "source": "https://polyhaven.com/a/dustpan",
+  "licence": "CC0"
+ },
+ "model:exterior_aircon_unit": {
+  "source": "https://polyhaven.com/a/exterior_aircon_unit",
+  "licence": "CC0"
+ },
+ "model:fire_hydrant": {
+  "source": "https://polyhaven.com/a/fire_hydrant",
+  "licence": "CC0"
+ },
+ "model:garden_gnome": {
+  "source": "https://polyhaven.com/a/garden_gnome",
+  "licence": "CC0"
+ },
+ "model:garden_hose_wall_mounted_01": {
+  "source": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
+  "licence": "CC0"
+ },
+ "model:garden_sprinkler_01": {
+  "source": "https://polyhaven.com/a/garden_sprinkler_01",
+  "licence": "CC0"
+ },
+ "model:hamburger_buns": {
+  "source": "https://polyhaven.com/a/hamburger_buns",
+  "licence": "CC0"
+ },
+ "model:hand_truck": {
+  "source": "https://polyhaven.com/a/hand_truck",
+  "licence": "CC0"
+ },
+ "model:industrial_storage_cart": {
+  "source": "https://polyhaven.com/a/industrial_storage_cart",
+  "licence": "CC0"
+ },
+ "model:jug_01": {
+  "source": "https://polyhaven.com/a/jug_01",
+  "licence": "CC0"
+ },
+ "model:ladder_sectioned_01": {
+  "source": "https://polyhaven.com/a/ladder_sectioned_01",
+  "licence": "CC0"
+ },
+ "model:marble_bust_01": {
+  "source": "https://polyhaven.com/a/marble_bust_01",
+  "licence": "CC0"
+ },
+ "model:metal_office_desk": {
+  "source": "https://polyhaven.com/a/metal_office_desk",
+  "licence": "CC0"
+ },
+ "model:metal_tool_chest": {
+  "source": "https://polyhaven.com/a/metal_tool_chest",
+  "licence": "CC0"
+ },
+ "model:metal_toolbox": {
+  "source": "https://polyhaven.com/a/metal_toolbox",
+  "licence": "CC0"
+ },
+ "model:metal_trash_can": {
+  "source": "https://polyhaven.com/a/metal_trash_can",
+  "licence": "CC0"
+ },
+ "model:mid_century_lounge_chair": {
+  "source": "https://polyhaven.com/a/mid_century_lounge_chair",
+  "licence": "CC0"
+ },
+ "model:modern_arm_chair_01": {
+  "source": "https://polyhaven.com/a/modern_arm_chair_01",
+  "licence": "CC0"
+ },
+ "model:modern_ceiling_lamp_01": {
+  "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+  "licence": "CC0"
+ },
+ "model:modern_coffee_table_01": {
+  "source": "https://polyhaven.com/a/modern_coffee_table_01",
+  "licence": "CC0"
+ },
+ "model:multi_cleaner_5_litre": {
+  "source": "https://polyhaven.com/a/multi_cleaner_5_litre",
+  "licence": "CC0"
+ },
+ "model:office_notepads": {
+  "source": "https://polyhaven.com/a/office_notepads",
+  "licence": "CC0"
+ },
+ "model:old_tyre": {
+  "source": "https://polyhaven.com/a/old_tyre",
+  "licence": "CC0"
+ },
+ "model:painted_wooden_bench": {
+  "source": "https://polyhaven.com/a/painted_wooden_bench",
+  "licence": "CC0"
+ },
+ "model:painted_wooden_cabinet": {
+  "source": "https://polyhaven.com/a/painted_wooden_cabinet",
+  "licence": "CC0"
+ },
+ "model:painted_wooden_chair_01": {
+  "source": "https://polyhaven.com/a/painted_wooden_chair_01",
+  "licence": "CC0"
+ },
+ "model:painted_wooden_chair_02": {
+  "source": "https://polyhaven.com/a/painted_wooden_chair_02",
+  "licence": "CC0"
+ },
+ "model:plastic_broom": {
+  "source": "https://polyhaven.com/a/plastic_broom",
+  "licence": "CC0"
+ },
+ "model:plastic_container": {
+  "source": "https://polyhaven.com/a/plastic_container",
+  "licence": "CC0"
+ },
+ "model:plastic_crate_01": {
+  "source": "https://polyhaven.com/a/plastic_crate_01",
+  "licence": "CC0"
+ },
+ "model:plastic_crate_02": {
+  "source": "https://polyhaven.com/a/plastic_crate_02",
+  "licence": "CC0"
+ },
+ "model:plastic_jerrycan": {
+  "source": "https://polyhaven.com/a/plastic_jerrycan",
+  "licence": "CC0"
+ },
+ "model:plastic_monobloc_chair_01": {
+  "source": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+  "licence": "CC0"
+ },
+ "model:plunger": {
+  "source": "https://polyhaven.com/a/plunger",
+  "licence": "CC0"
+ },
+ "model:potted_plant_01": {
+  "source": "https://polyhaven.com/a/potted_plant_01",
+  "licence": "CC0"
+ },
+ "model:potted_plant_02": {
+  "source": "https://polyhaven.com/a/potted_plant_02",
+  "licence": "CC0"
+ },
+ "model:potted_plant_04": {
+  "source": "https://polyhaven.com/a/potted_plant_04",
+  "licence": "CC0"
+ },
+ "model:propane_tank": {
+  "source": "https://polyhaven.com/a/propane_tank",
+  "licence": "CC0"
+ },
+ "model:retro_multimeter": {
+  "source": "https://polyhaven.com/a/retro_multimeter",
+  "licence": "CC0"
+ },
+ "model:rubber_boots": {
+  "source": "https://polyhaven.com/a/rubber_boots",
+  "licence": "CC0"
+ },
+ "model:security_camera_01": {
+  "source": "https://polyhaven.com/a/security_camera_01",
+  "licence": "CC0"
+ },
+ "model:sofa_03": {
+  "source": "https://polyhaven.com/a/sofa_03",
+  "licence": "CC0"
+ },
+ "model:spray_paint_bottles": {
+  "source": "https://polyhaven.com/a/spray_paint_bottles",
+  "licence": "CC0"
+ },
+ "model:standing_chalkboard_01": {
+  "source": "https://polyhaven.com/a/standing_chalkboard_01",
+  "licence": "CC0"
+ },
+ "model:stationery_supplies": {
+  "source": "https://polyhaven.com/a/stationery_supplies",
+  "licence": "CC0"
+ },
+ "model:steel_frame_shelves_01": {
+  "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+  "licence": "CC0"
+ },
+ "model:tire_pump": {
+  "source": "https://polyhaven.com/a/tire_pump",
+  "licence": "CC0"
+ },
+ "model:tool_cart": {
+  "source": "https://polyhaven.com/a/tool_cart",
+  "licence": "CC0"
+ },
+ "model:trashbag": {
+  "source": "https://polyhaven.com/a/trashbag",
+  "licence": "CC0"
+ },
+ "model:utility_box_02": {
+  "source": "https://polyhaven.com/a/utility_box_02",
+  "licence": "CC0"
+ },
+ "model:vehicle_ev": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_exotic": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_exwheels": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_moto": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_parts": {
+  "source": "Made for this project (engine, brake and shop parts): src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_rig": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_rigbody": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_sedan": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_truck": {
+  "source": "Made for this project (pickup body): src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_v10": {
+  "source": "Made for this project: src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_wheels": {
+  "source": "Made for this project (wheels, tyres and rotors): src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vintage_grandfather_clock_01": {
+  "source": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+  "licence": "CC0"
+ },
+ "model:vintage_suitcase": {
+  "source": "https://polyhaven.com/a/vintage_suitcase",
+  "licence": "CC0"
+ },
+ "model:wall_clock": {
+  "source": "https://polyhaven.com/a/wall_clock",
+  "licence": "CC0"
+ },
+ "model:water_manhole_cover": {
+  "source": "https://polyhaven.com/a/water_manhole_cover",
+  "licence": "CC0"
+ },
+ "model:watering_can_metal_01": {
+  "source": "https://polyhaven.com/a/watering_can_metal_01",
+  "licence": "CC0"
+ },
+ "model:wine_bottles_01": {
+  "source": "https://polyhaven.com/a/wine_bottles_01",
+  "licence": "CC0"
+ },
+ "model:wooden_bowl_01": {
+  "source": "https://polyhaven.com/a/wooden_bowl_01",
+  "licence": "CC0"
+ },
+ "model:wooden_bucket_01": {
+  "source": "https://polyhaven.com/a/wooden_bucket_01",
+  "licence": "CC0"
+ },
+ "model:wooden_crate_01": {
+  "source": "https://polyhaven.com/a/wooden_crate_01",
+  "licence": "CC0"
+ },
+ "model:wooden_cutting_board": {
+  "source": "https://polyhaven.com/a/wooden_cutting_board",
+  "licence": "CC0"
+ },
+ "model:wooden_ladder": {
+  "source": "https://polyhaven.com/a/wooden_ladder",
+  "licence": "CC0"
+ },
+ "model:worn_metal_rack": {
+  "source": "https://polyhaven.com/a/worn_metal_rack",
+  "licence": "CC0"
+ },
+ "model:yellow_onion": {
+  "source": "https://polyhaven.com/a/yellow_onion",
+  "licence": "CC0"
+ },
+ "hdri:kloofendal_43d_clear_puresky": {
+  "source": "https://polyhaven.com/a/kloofendal_43d_clear_puresky",
+  "licence": "CC0"
+ },
+ "hdri:kloofendal_48d_partly_cloudy_puresky": {
+  "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+  "licence": "CC0"
+ },
+ "hdri:kloofendal_overcast_puresky": {
+  "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+  "licence": "CC0"
+ },
+ "hdri:kloppenheim_06_puresky": {
+  "source": "https://polyhaven.com/a/kloppenheim_06_puresky",
+  "licence": "CC0"
+ },
+ "hdri:qwantani_moon_noon_puresky": {
+  "source": "https://polyhaven.com/a/qwantani_moon_noon_puresky",
+  "licence": "CC0"
+ },
+ "hdri:small_empty_room_1": {
+  "source": "https://polyhaven.com/a/small_empty_room_1",
+  "licence": "CC0"
+ },
+ "hdri:suburban_garden": {
+  "source": "https://polyhaven.com/a/suburban_garden",
+  "licence": "CC0"
+ },
+ "hdri:workshop": {
+  "source": "https://polyhaven.com/a/workshop",
+  "licence": "CC0"
+ },
+ "person:boy": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:cook": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:dad": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:elder": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:fire": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:girl": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:lady": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:man": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:manager": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:medic": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:vest": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:vestf": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:woman": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ },
+ "person:worker": {
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence": "MIT, copyright (c) 2020 Microsoft, full text in public/assets/people/LICENSE.txt"
+ }
+}
