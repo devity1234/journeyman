@@ -447,6 +447,10 @@
   "source": "Made for this project (engine, brake and shop parts): src/kit/vehicle/author",
   "licence": "Own work"
  },
+ "model:vehicle_parts_vr": {
+  "source": "Made for this project: src/kit/vehicle/author/vr.mjs",
+  "licence": "Own work"
+ },
  "model:vehicle_rig": {
   "source": "Made for this project: src/kit/vehicle/author",
   "licence": "Own work"
@@ -459,8 +463,16 @@
   "source": "Made for this project: src/kit/vehicle/author",
   "licence": "Own work"
  },
+ "model:vehicle_sedan_vr": {
+  "source": "Made for this project: src/kit/vehicle/author/vr.mjs",
+  "licence": "Own work"
+ },
  "model:vehicle_truck": {
   "source": "Made for this project (pickup body): src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_truck_vr": {
+  "source": "Made for this project: src/kit/vehicle/author/vr.mjs",
   "licence": "Own work"
  },
  "model:vehicle_v10": {
@@ -469,6 +481,10 @@
  },
  "model:vehicle_wheels": {
   "source": "Made for this project (wheels, tyres and rotors): src/kit/vehicle/author",
+  "licence": "Own work"
+ },
+ "model:vehicle_wheels_vr": {
+  "source": "Made for this project: src/kit/vehicle/author/vr.mjs",
   "licence": "Own work"
  },
  "model:vintage_grandfather_clock_01": {
